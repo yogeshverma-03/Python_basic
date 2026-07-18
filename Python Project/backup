@@ -1,0 +1,15 @@
+# while True:
+#     subject = random.choice(subjects)
+#     action = random.choice(actions)
+#     place_or_thing = random.choice(place_or_things)
+    
+#     headline = f" BREAKING NEWS: {subject} {action} {place_or_thing}"  # f is stand for forwarded string, ke wajah se sbko ek jagah pr le aayenge
+
+#     print("\n"+ headline)  #+ is stand for concatination
+
+#     user_input = input("\nDo you want another headline? (yes/no) ").strip().lower()  #strip jo hai extra spaces remove krta hai..
+
+#     if user_input == "no":
+#         break
+
+# print("\nThanks for using the Fake News Headline Generator, Have a fun day")

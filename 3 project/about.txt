@@ -1,0 +1,9 @@
+condition -> to impliment a logic
+loops -> menu system
+dictionary -> to store data 
+
+Teacher side:
+1- add student
+2- view all students
+3- check result
+4- exit
